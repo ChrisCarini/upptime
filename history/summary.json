@@ -6,9 +6,9 @@
     "slug": "chriscarini-com",
     "status": "down",
     "uptime": "98.57%",
-    "uptimeDay": "67.52%",
-    "uptimeWeek": "86.53%",
-    "uptimeMonth": "94.09%",
+    "uptimeDay": "66.52%",
+    "uptimeWeek": "86.38%",
+    "uptimeMonth": "94.06%",
     "uptimeYear": "91.45%",
     "time": 974,
     "timeDay": 736,
@@ -120,7 +120,7 @@
       "2026-12-18": 366,
       "2026-12-19": 97,
       "2026-12-22": 438,
-      "2026-12-23": 29
+      "2026-12-23": 44
     }
   },
   {
@@ -130,9 +130,9 @@
     "slug": "jetbrains-chriscarini-com",
     "status": "down",
     "uptime": "99.56%",
-    "uptimeDay": "68.19%",
-    "uptimeWeek": "86.77%",
-    "uptimeMonth": "94.19%",
+    "uptimeDay": "67.19%",
+    "uptimeWeek": "86.63%",
+    "uptimeMonth": "94.16%",
     "uptimeYear": "97.76%",
     "time": 273,
     "timeDay": 279,
@@ -225,7 +225,7 @@
       "2026-12-18": 356,
       "2026-12-19": 97,
       "2026-12-22": 434,
-      "2026-12-23": 25
+      "2026-12-23": 39
     }
   },
   {
@@ -235,9 +235,9 @@
     "slug": "skypi-chriscarini-com",
     "status": "down",
     "uptime": "99.57%",
-    "uptimeDay": "68.86%",
-    "uptimeWeek": "87.01%",
-    "uptimeMonth": "94.29%",
+    "uptimeDay": "67.86%",
+    "uptimeWeek": "86.86%",
+    "uptimeMonth": "94.26%",
     "uptimeYear": "97.82%",
     "time": 342,
     "timeDay": 295,
@@ -330,7 +330,7 @@
       "2026-12-18": 346,
       "2026-12-19": 97,
       "2026-12-22": 429,
-      "2026-12-23": 20
+      "2026-12-23": 34
     }
   },
   {
@@ -340,7 +340,7 @@
     "slug": "blog-chriscarini-com",
     "status": "up",
     "uptime": "98.88%",
-    "uptimeDay": "52.10%",
+    "uptimeDay": "53.10%",
     "uptimeWeek": "77.31%",
     "uptimeMonth": "83.62%",
     "uptimeYear": "93.27%",
@@ -429,7 +429,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/flask-over-fastcgi.demo.chriscarini.com.ico",
     "slug": "flask-over-fastcgi-demo-chriscarini-com",
     "status": "down",
-    "uptime": "80.86%",
+    "uptime": "80.85%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -515,7 +515,7 @@
       "2026-08-14": 33,
       "2026-08-17": 29,
       "2026-08-18": 16,
-      "2026-12-23": 238,
+      "2026-12-23": 252,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -661,7 +661,7 @@
     "timeMonth": 180,
     "timeYear": 214,
     "dailyMinutesDown": {
-      "2026-12-23": 238,
+      "2026-12-23": 252,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -1034,7 +1034,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/fastapi-over-fastcgi.demo.chriscarini.com.ico",
     "slug": "fastapi-over-fastcgi-demo-chriscarini-com",
     "status": "down",
-    "uptime": "79.83%",
+    "uptime": "79.82%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1126,7 +1126,7 @@
       "2026-08-01": 65,
       "2026-08-14": 24,
       "2026-08-17": 19,
-      "2026-12-23": 238,
+      "2026-12-23": 252,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -1272,7 +1272,7 @@
     "timeMonth": 178,
     "timeYear": 213,
     "dailyMinutesDown": {
-      "2026-12-23": 238,
+      "2026-12-23": 252,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
